@@ -1,0 +1,2 @@
+## Cobertura Espacial
+## Cobertura Temporal
