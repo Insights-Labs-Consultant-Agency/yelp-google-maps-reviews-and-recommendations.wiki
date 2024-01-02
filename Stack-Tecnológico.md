@@ -1,0 +1,1 @@
+## Pagina para documentar el stack tecnológico elegido y su fundamentación
