@@ -5,8 +5,8 @@
 1. <a href="#insights-labs-🚀">Sobre nosotros</a>
 1. <a href="#nuestro-equipo">Nuestro Equipo</a>
 1. <a href="#resposabilidades">Responsabilidades</a>
-1. <a href="#equipos">Equipos</a>
-1. <a href="#roles">Roles</a>
+    - <a href="#equipos">Equipos</a>
+    - <a href="#roles">Roles</a>
 
 # Insights Labs 🚀
 Somos una consultora de análisis de datos que ayuda a las empresas a tomar mejores decisiones basadas en datos. Ofrecemos servicios de investigación, visualización, modelado y machine learning, utilizando las mejores herramientas y metodologías del mercado.
