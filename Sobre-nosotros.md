@@ -1,3 +1,13 @@
+<!-- TODO: Agregar banner path-->
+![Banner](dasda)
+
+## Contenido
+1. <a href="#insights-labs-🚀">Sobre nosotros</a>
+1. <a href="#nuestro-equipo">Nuestro Equipo</a>
+1. <a href="#resposabilidades">Responsabilidades</a>
+1. <a href="#equipos">Equipos</a>
+1. <a href="#roles">Roles</a>
+
 # Insights Labs 🚀
 Somos una consultora de análisis de datos que ayuda a las empresas a tomar mejores decisiones basadas en datos. Ofrecemos servicios de investigación, visualización, modelado y machine learning, utilizando las mejores herramientas y metodologías del mercado.
 
@@ -5,11 +15,11 @@ Somos una consultora de análisis de datos que ayuda a las empresas a tomar mejo
 
 | Equipo              | Rol            | Nombre                | Contacto |
 |-------------------- | -------------- | --------------------- | -------- |
-| Data Infrastructure | Data Engineer  | Jimmy Pachon          | [![linkedin-shield]][linkedin-pachon]  |
-| Data Research       | Data Analyst   | Freddy Ampueda        | [![linkedin-shield]][linkedin-ampueda] |
-| Machine Learning    | Data Scientist | Freddy Pinto          | [![linkedin-shield]][linkedin-pizarro] |
-| Data Visualization  | Data Analyst   | Javier Pizarro        | [![linkedin-shield]][linkedin-pinto]   |
-| Data Visualization  | Data Analyst   | Cristopher Morales    | [![linkedin-shield]][linkedin-morales] |
+| Data Infrastructure | Data Engineer  | Jimmy Pachon          | [![LinkedIn][linkedin-shield]][linkedin-pachon]  |
+| Data Research       | Data Analyst   | Freddy Ampueda        | [![LinkedIn][linkedin-shield]][linkedin-ampueda] |
+| Machine Learning    | Data Scientist | Freddy Pinto          | [![LinkedIn][linkedin-shield]][linkedin-pizarro] |
+| Data Visualization  | Data Analyst   | Javier Pizarro        | [![LinkedIn][linkedin-shield]][linkedin-pinto]   |
+| Data Visualization  | Data Analyst   | Cristopher Morales    | [![LinkedIn][linkedin-shield]][linkedin-morales] |
 | Project Management  | Scrum Master   | Maximiliano Vaca Coll |           |
 <!-- |                     | Product Owner  |                       |           | -->
 
