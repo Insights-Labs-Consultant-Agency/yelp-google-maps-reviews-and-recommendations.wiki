@@ -17,10 +17,10 @@ Podemos  observar que el comportamiento de las franquicas se situan en la parte 
 ## Vegan Food.
 [![Vegan-food.jpg](https://i.postimg.cc/52NqZqHd/Vegan-food.jpg)](https://postimg.cc/Lnw1PPBN)
 
-##Vegetarian Food.
+## Vegetarian Food.
 [![Vegetarian-food.jpg](https://i.postimg.cc/sgdCmx1h/Vegetarian-food.jpg)](https://postimg.cc/6y0P59rW)
 
-##healthy Food.
+## healthy Food.
 [![healthy-Food.jpg](https://i.postimg.cc/rsNZ9VHS/healthy-Food.jpg)](https://postimg.cc/9wzBmhCM)
 
 
