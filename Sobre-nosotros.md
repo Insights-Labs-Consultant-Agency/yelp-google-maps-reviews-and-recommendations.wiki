@@ -9,6 +9,7 @@ Somos una consultora de análisis de datos que ayuda a las empresas a tomar mejo
 | Data Research       | Data Analyst   | Freddy Ampueda        | [![linkedin-shield]][linkedin-ampueda] |
 | Machine Learning    | Data Scientist | Freddy Pinto          | [![linkedin-shield]][linkedin-pizarro] |
 | Data Visualization  | Data Analyst   | Javier Pizarro        | [![linkedin-shield]][linkedin-pinto]   |
+| Data Visualization  | Data Analyst   | Cristopher Morales    | [![linkedin-shield]][linkedin-morales] |
 | Project Management  | Scrum Master   | Maximiliano Vaca Coll |           |
 <!-- |                     | Product Owner  |                       |           | -->
 
@@ -71,5 +72,6 @@ Equipo responsable de coordinar proyectos, establecer plazos y asegurar que se c
 [linkedin-ampueda]: https://www.linkedin.com/in/freddy-ampueda/
 [linkedin-pizarro]: https://www.linkedin.com/in/javier-pizarro-187766111/
 [linkedin-pinto]: https://www.linkedin.com/in/FreddyPinto-/
-[foto-de-perfil]: https://avatars.githubusercontent.com/u/140009843?v=4
+[linkedin-morales]: https://www.linkedin.com/in/cristopher-morales-04b67616b/
+<!-- [foto-de-perfil]: https://avatars.githubusercontent.com/u/140009843?v=4 -->
 
