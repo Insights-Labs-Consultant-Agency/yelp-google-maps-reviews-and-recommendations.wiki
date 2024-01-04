@@ -1,0 +1,8 @@
+* [Home](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/wiki)
+* [Sobre Nosotros](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/wiki/Sobre-nosotros)
+* [Objetivos](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/wiki/Objetivos)
+* [KPIs](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/wiki/KPIs)
+* [Alcance](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/wiki/Alcance)
+* [Descripción del Producto](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/wiki/Descripci%C3%B3n-del-Producto)
+* [Metodología de Trabajo](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/wiki/Metodolog%C3%ADa-de-Trabajo)
+* [Stack Tecnológico](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/wiki/Stack-Tecnol%C3%B3gico)
