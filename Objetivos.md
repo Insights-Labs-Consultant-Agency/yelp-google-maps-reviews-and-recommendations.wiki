@@ -21,10 +21,11 @@ En este proyecto, se han definido un objetivo general y varios objetivos especí
 
 ## Objetivo General
 
-- Desarrollar un plan de expansión basado en el análisis de datos de las plataformas Yelp y Google Maps, que permita al conglomerado de franquicias de comida vegana aumentar su cuota de mercado, mejorar su reputación y satisfacer las necesidades de los consumidores veganos en los estados de Florida, Nevada y Virgina. 
+- Desarrollar un plan de expansión basado en el análisis de datos de las plataformas Yelp y Google Maps, que permita al conglomerado de franquicias de comida vegana aumentar su cuota de mercado, mejorar su reputación y satisfacer las necesidades de los consumidores veganos en los estados de Florida, Nevada y Virginia. 
 
 ## Objetivos Específicos
 
-- Detectar las localidades dentro de los estados objetivos donde hay mayor posibilidad de expansión de las franquicias, utilizando un modelo de clasificación que tenga en cuenta variables como la demanda, la competencia, el perfil de los clientes potenciales y los factores externos. Seleccionar al menos tres localidades candidatas para el plan de expansión dentro de los próximos tres meses.
-- Establecer un modelo de NLP para analizar las reseñas de sus franquicias actuales e identificar las características que más valoran los consumidores veganos, utilizando el servicio Amazon Comprehend. Obtener un informe con los aspectos positivos y negativos de cada franquicia, y las sugerencias de mejora para el menú y la oferta. Lograr una precisión del modelo superior al 80% y un índice de satisfacción del cliente superior al 90% dentro de los próximos seis meses.
-- Realizar un chatbot basado en NLP para responder a las preguntas de los clientes y proporcionarles información sobre sus franquicias, utilizando la API de Google Gemini. Obtener un chatbot que pueda interactuar con los clientes de forma natural, fluida y precisa, y que pueda resolver sus dudas, sugerencias y reclamos. Lograr una tasa de respuesta superior al 90% y una tasa de fidelización superior al 80% dentro de los próximos doce meses.
+- Detectar las localidades dentro de los estados objetivos donde hay mayor posibilidad de expansión de las franquicias, mediante un análisis de mercado que tenga en cuenta variables como la demanda, la competencia, el perfil de los clientes potenciales y los factores externos. 
+- Establecer un modelo de NLP para analizar las reseñas de las franquicias e identificar las características que más valoran los consumidores veganos y obtener un informe con los aspectos positivos y negativos de cada franquicia, y las sugerencias de mejora para el menú y la oferta.
+- Desarrollar un sistema de recomendación de restaurantes que pueda ofrecer recomendaciones personalizadas, basadas en las experiencias previas y las preferencias de los usuarios. 
+- Realizar un chatbot basado en NLP para responder a las preguntas de los clientes y proporcionarles información sobre las franquicias, que pueda interactuar  de forma natural, fluida y precisa para resolver sus dudas, sugerencias y reclamos. 
