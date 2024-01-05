@@ -21,7 +21,7 @@ En este proyecto, se han definido un objetivo general y varios objetivos especí
 
 ## Objetivo General
 
-- Desarrollar un plan de expansión basado en el análisis de datos de las plataformas Yelp y Google Maps, que permita al conglomerado de franquicias de comida vegana aumentar su cuota de mercado, mejorar su reputación y satisfacer las necesidades de los consumidores veganos en los estados de Florida, Nevada y Virginia. 
+- Proporcionar un análisis completo de los datos de las plataformas Yelp y Google Maps, que permita desarrollar un plan de expansión al conglomerado de franquicias de comida vegana aumentar su cuota de mercado, mejorar su reputación y satisfacer las necesidades de los consumidores veganos en los estados de Florida, Nevada y Virginia. 
 
 ## Objetivos Específicos
 
