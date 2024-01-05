@@ -8,11 +8,11 @@
 
 # Introducción
 
-Este proyecto se trata de analizar el mercado estadounidense de comida saludable y afines, usando datos de Yelp y Google Maps. Se busca entender las opiniones y preferencias de los usuarios de ambas plataformas, así como las tendencias y oportunidades de negocio en el sector. El objetivo es crear herramientas de data que permitan realizar análisis de sentimientos, predecir el crecimiento o decrecimiento del rubro de comida saludable y afines, sugerir las mejores ubicaciones para los nuevos locales, y crear un sistema de recomendación de restaurantes personalizado para los usuarios. 
+Este proyecto se trata de analizar el mercado estadounidense de comida vegetariana y afines, usando datos de Yelp y Google Maps. Se busca entender las opiniones y preferencias de los usuarios de ambas plataformas, así como las tendencias y oportunidades de negocio en el sector. El objetivo es crear herramientas de data que permitan realizar análisis de sentimientos, predecir el crecimiento o decrecimiento del rubro de comida vegetariana y afines, sugerir las mejores ubicaciones para los nuevos locales, y crear un sistema de recomendación de restaurantes personalizado para los usuarios. 
 
 ## Nuestro Cliente
 
-Nuestro cliente es un conglomerado de empresas de restaurantes de comida saludable y afines, que desea expandir su mercado y ofrecer una mejor experiencia a sus clientes. El conglomerado está formado por tres franquicias: envegan, NuVegan Cafe y Veggie Grill.
+Nuestro cliente es un conglomerado de empresas de restaurantes de comida vegetariana y afines, que desea expandir su mercado y ofrecer una mejor experiencia a sus clientes. El conglomerado está formado por tres franquicias: envegan, NuVegan Cafe y Veggie Grill.
 
 ![Logo de envegan](https://raw.githubusercontent.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/reference-arquitecture/assets/icons/envegan-logo.png)
 
@@ -66,18 +66,18 @@ Es una franquicia de restaurantes veganos que se fundó en 2006 en Irvine, Calif
 
 ## Planteamiento del Problema
 
-El mercado estadounidense de restaurantes de comida saludable y afines es un sector en crecimiento, que responde a las demandas de los consumidores por una alimentación más equilibrada, variada y sostenible. Sin embargo, también es un sector competitivo y dinámico, que se ve afectado por diversos factores externos, como la situación económica, social y sanitaria, las preferencias y hábitos de los clientes, las tendencias y las innovaciones tecnológicas.
+El mercado estadounidense de restaurantes de comida vegetariana y afines es un sector en crecimiento, que responde a las demandas de los consumidores por una alimentación más equilibrada, variada y sostenible. Sin embargo, también es un sector competitivo y dinámico, que se ve afectado por diversos factores externos, como la situación económica, social y sanitaria, las preferencias y hábitos de los clientes, las tendencias y las innovaciones tecnológicas.
 
-Para tener éxito en este mercado, es necesario conocer a fondo el comportamiento y las opiniones de los clientes, así como las características y el rendimiento de los negocios relacionados con el rubro de comida saludable. Esto implica recopilar, analizar y procesar grandes cantidades de datos, provenientes de diversas fuentes.
+Para tener éxito en este mercado, es necesario conocer a fondo el comportamiento y las opiniones de los clientes, así como las características y el rendimiento de los negocios relacionados con el rubro de comida vegetariana. Esto implica recopilar, analizar y procesar grandes cantidades de datos, provenientes de diversas fuentes.
 
-Los datos de Yelp y Google Maps son fuentes valiosas de información sobre las opiniones y comportamientos de los usuarios de estas plataformas, que pueden servir para mejorar la oferta y la calidad de los servicios de restaurantes de comida saludable y afines. Sin embargo, el análisis de estos datos implica desafíos técnicos y metodológicos, como la extracción, limpieza, integración, procesamiento y visualización de grandes volúmenes de datos heterogéneos y no estructurados. Además, se requiere de técnicas avanzadas de análisis de sentimientos, predicción de tendencias, sugerencia de ubicaciones y recomendación de restaurantes, que permitan generar insights accionables y personalizados para el cliente y los usuarios.
+Los datos de Yelp y Google Maps son fuentes valiosas de información sobre las opiniones y comportamientos de los usuarios de estas plataformas, que pueden servir para mejorar la oferta y la calidad de los servicios de restaurantes de comida vegetariana y afines. Sin embargo, el análisis de estos datos implica desafíos técnicos y metodológicos, como la extracción, limpieza, integración, procesamiento y visualización de grandes volúmenes de datos heterogéneos y no estructurados. Además, se requiere de técnicas avanzadas de análisis de sentimientos, predicción de tendencias, sugerencia de ubicaciones y recomendación de restaurantes, que permitan generar insights accionables y personalizados para el cliente y los usuarios.
 
-Como parte del objetivo de este proyecto para crear un Data Product que permita realizar un análisis integral del mercado estadounidense de comida saludable y afines, usando datos de Yelp y Google Maps, y ofrecer soluciones innovadoras y efectivas para nuestro clientes se plantean las siguientes preguntas de investigación:
+Como parte del objetivo de este proyecto para crear un Data Product que permita realizar un análisis integral del mercado estadounidense de comida vegetariana y afines, usando datos de Yelp y Google Maps, y ofrecer soluciones innovadoras y efectivas para nuestro clientes se plantean las siguientes preguntas de investigación:
 
-- ¿Qué opinan los usuarios de Yelp y Google Maps sobre los restaurantes y otros negocios afines al rubro de comida saludable en Estados Unidos?
+- ¿Qué opinan los usuarios de Yelp y Google Maps sobre los restaurantes y otros negocios afines al rubro de comida vegetariana en Estados Unidos?
 - ¿Qué factores influyen en la satisfacción o insatisfacción de los usuarios con estos servicios?
-- ¿Qué tendencias existen dentro del rubro de comida saludable y afines? ¿Cuales tienen mayor o menor demanda y crecimiento en el mercado estadounidense?
-- ¿Qué variables se deben considerar para sugerir las mejores ubicaciones para los nuevos locales de restaurantes de comida saludable y afines?
+- ¿Qué tendencias existen dentro del rubro de comida vegetariana y afines? ¿Cuales tienen mayor o menor demanda y crecimiento en el mercado estadounidense?
+- ¿Qué variables se deben considerar para sugerir las mejores ubicaciones para los nuevos locales de restaurantes de comida vegetariana y afines?
 - ¿Cómo crear un sistema de recomendación de restaurantes que se adapte a las preferencias y experiencias previas de los usuarios de Yelp y Google Maps?
 
-La importancia y relevancia de este proyecto radica en que se busca aportar al conocimiento y la comprensión del mercado estadounidense de comida saludable y afines, así como brindar soluciones que beneficien a nuestro cliente y sus usuarios, mediante el uso de técnicas y herramientas de data science.
+La importancia y relevancia de este proyecto radica en que se busca aportar al conocimiento y la comprensión del mercado estadounidense de comida vegetariana y afines, así como brindar soluciones que beneficien a nuestro cliente y sus usuarios, mediante el uso de técnicas y herramientas de data science.
