@@ -1,13 +1,18 @@
-## Cobertura Espacial
-## Cobertura Temporal.
-- Levantamiendo Georefencial de nuestros clientes, especificamente el conglomerado de Comida Vegana ( envegan, Nuvegan Café, Veggie Grill)
-Para Esta tarea utilizamos la herramienta de google MAPS.
+## Contenido
+1. <a href="#Alcance-temporal">Alcance Temporal</a>
+1. <a href="#Alcance-espacial">Alcance Espacial</a>
+
+## Alcance Temporal
+## Alcance Espacial
+- Levantamiendo Georefencial de nuestros clientes, especificamente el conglomerado de comida vegetariana envegan, NuVegan Café y Veggie Grill.
+
+Para Esta tarea utilizamos la herramienta de Google Maps.
+
 [![mapa-Vegano.jpg](https://i.postimg.cc/T1WxCD6Z/mapa-Vegano.jpg)](https://postimg.cc/SYqHKjjr)
 
 Enlace: [Mapa](https://www.google.com/maps/d/edit?hl=es&mid=1jK8YI1RtyPBqyilB_70E1ENUKvcDHJM&ll=37.267281190465255%2C-109.32442624575575&z=4 "Mapa")
 
-Podemos  observar que el comportamiento de las franquicas se situan en la parte Este   del país como  en las ciudades de: Washington DC, Baltimore, Richmond y Atlanta.  Tambien  este conglomerado tiene crecimiento en la parte Oeste,  especificamente en las ciudades de Los Angeles y San Jose, que pertenecen al estado de Califormia.
-
+Podemos  observar que el comportamiento de las franquicas se situan en la parte Este del país como en las ciudades de: Washington DC, Baltimore, Richmond y Atlanta.  Tambien  este conglomerado tiene crecimiento en la parte Oeste,  especificamente en las ciudades de Los Angeles y San Jose, que pertenecen al estado de Califormia.
 
 - Analisis exploratorio a traves de google Trends.
   Este proceso tiene como objetivo obtener una visión general de las  tendencias gastronómicas de comida sana, Vegana, Vegetariana en los Estados Unidos,  esto con el fin de que puedan ser útiles para la toma de decisiones.
@@ -27,5 +32,5 @@ Podemos  observar que el comportamiento de las franquicas se situan en la parte 
 
  Luego de hacer una evaluación exhaustiva   determinamos que los estados donde vamos a expandir las fraquicias son: 
  1. Nevada.
- 2. Virgina.
+ 2. Virginia.
  3. Florida.
