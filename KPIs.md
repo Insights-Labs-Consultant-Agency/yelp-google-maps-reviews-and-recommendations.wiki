@@ -50,6 +50,7 @@ A partir de la relación de la cantidad de restaurantes de comida saludable (ofe
 * **Métrica**: Cantidad de total de restaurantes de comida saludable/cantidad de total de reseñas de restaurantes de comida saludable por localidad.
 * **Objetivo**: Identificar el top 3 de localidades potenciales por estado.
 
+
 $$
 \mathrm{KPI}=\dfrac{Total_{restaurantes}}{R_{total}}\cdot100
 $$
