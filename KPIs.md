@@ -35,7 +35,7 @@ Mide el grado de satisfacción de los clientes con el servicio de los restaurant
 El cliente desea mantener una tasa de satisfacción positiva con respecto a sus servicios. Para esto, procederemos a extraer palabras claves y realizar análisis de opinión segmentada. Por ejemplo, un cliente proporciona la siguiente reseña: «Los tacos estaban deliciosos y el personal era amable».Se puede determinar la opinión sobre las entidades y los atributos del restaurante que los clientes mencionan en las reseñas. En este ejemplo, el cliente hizo comentarios positivos sobre los «tacos» y el «personal».
 
 * **Métrica**: Cantidad de comentarios negativos y positivos respecto al servicio sobre cantidad de comentarios totales respecto al servicio.
-* **Objetivo**: Disminuir 5% la cantidad de comentarios negativos y aumentar 5% los positivos mensualmente.
+* **Objetivo**: Aumentar 5% la cantidad de comentarios positivos por servicio mensualmente.
 
 $$
 \mathrm{KPI}=\dfrac{R_{servicio}^{+}}{R_{totalservicio}}\cdot100
