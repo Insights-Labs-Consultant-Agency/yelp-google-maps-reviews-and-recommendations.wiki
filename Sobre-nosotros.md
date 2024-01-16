@@ -11,17 +11,17 @@
 # Insights Labs 🚀
 Somos una consultora de análisis de datos que ayuda a las empresas a tomar mejores decisiones basadas en datos. Ofrecemos servicios de investigación, visualización, modelado y machine learning, utilizando las mejores herramientas y metodologías del mercado.
 
-## Nuestro Equipo
+## Nuestro Equipo 
 
-| Equipo              | Rol            | Nombre                | Contacto |
-|-------------------- | -------------- | --------------------- | -------- |
-| Data Infrastructure | Data Engineer  | Jimmy Pachon          | [![LinkedIn][linkedin-shield]][linkedin-pachon]  |
-| Data Research       | Data Analyst   | Freddy Ampueda        | [![LinkedIn][linkedin-shield]][linkedin-ampueda] |
-| Machine Learning    | Data Scientist | Freddy Pinto          | [![LinkedIn][linkedin-shield]][linkedin-pizarro] |
-| Data Visualization  | Data Analyst   | Javier Pizarro        | [![LinkedIn][linkedin-shield]][linkedin-pinto]   |
-| Data Visualization  | Data Analyst   | Cristopher Morales    | [![LinkedIn][linkedin-shield]][linkedin-morales] |
-| Project Management  | Scrum Master   | Maximiliano Vaca Coll |           |
-<!-- |                     | Product Owner  |                       |           | -->
+| Equipo              | Rol            |   |  Nombre              | Contacto | |
+|-------------------- | -------------- | - |--------------------- | -------- |-|
+| Data Infrastructure | Data Engineer  | <img src="https://avatars.githubusercontent.com/u/140009843?v=4" width=48 style="border-radius:50%"> | Jimmy Pachon          | [![LinkedIn][linkedin-shield]][linkedin-pachon]  | [![GitHub][github-shield]][github-pachon] |
+| Data Research       | Data Analyst   | <img src="https://avatars.githubusercontent.com/u/110296341?v=4" width=48 style="border-radius:50%"> | Freddy Ampueda        | [![LinkedIn][linkedin-shield]][linkedin-ampueda] | [![GitHub][github-shield]][github-ampueda] |
+| Machine Learning    | Data Scientist | <img src="https://avatars.githubusercontent.com/u/78459929?v=4" width=48 style="border-radius:50%">  | Freddy Pinto          | [![LinkedIn][linkedin-shield]][linkedin-pinto]   | [![GitHub][github-shield]][github-pinto]  |
+| Data Visualization  | Data Analyst   | <img src="https://avatars.githubusercontent.com/u/90941874?v=4" width=48 style="border-radius:50%"> | Javier Pizarro        | [![LinkedIn][linkedin-shield]][linkedin-pizarro] | [![GitHub][github-shield]][github-pizarro] |
+| Data Visualization  | Data Analyst   | <img src="https://avatars.githubusercontent.com/u/45972845?v=4" width=48 style="border-radius:50%"> | Cristopher Morales    | [![LinkedIn][linkedin-shield]][linkedin-morales] | [![GitHub][github-shield]][github-morales] |
+| Project Management  | Scrum Master   |  |Maximiliano Vaca Coll |       ||
+| Project Management  | Product Owner  | |Angela Aguirre         |       ||
 
 ## Resposabilidades
 
@@ -72,16 +72,22 @@ Equipo responsable de coordinar proyectos, establecer plazos y asegurar que se c
 - Trabaja con el cliente para definir el backlog del producto.
 - Actúa como punto de contacto para el equipo para cualquier aclaración de requisitos comerciales.
 
-<!-- <a href = "https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/graphs/contributors">
-   <img src="https://avatars.githubusercontent.com/u/140009843?v=4" width="50" height="50" style="border-radius:50%"/>
- </a> -->
 
 <!-- MARKDOWN LINKS -->
+
+<!-- LINKEDIN -->
 [linkedin-shield]: https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
 [linkedin-pachon]: https://www.linkedin.com/in/jimmy-pachon-gomez-171591261/
 [linkedin-ampueda]: https://www.linkedin.com/in/freddy-ampueda/
 [linkedin-pizarro]: https://www.linkedin.com/in/javier-pizarro-187766111/
 [linkedin-pinto]: https://www.linkedin.com/in/FreddyPinto-/
 [linkedin-morales]: https://www.linkedin.com/in/cristopher-morales-04b67616b/
-<!-- [foto-de-perfil]: https://avatars.githubusercontent.com/u/140009843?v=4 -->
+
+<!-- GITHUB -->
+[github-shield]: https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white
+[github-pachon]: https://github.com/JimmyPachon
+[github-ampueda]: https://github.com/ampuedaf
+[github-pizarro]: https://github.com/cjpizarroz
+[github-pinto]: https://www.linkedin.com/in/FreddyPinto-/
+[github-morales]: https://github.com/eristofferius/
 
