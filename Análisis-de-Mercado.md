@@ -60,13 +60,20 @@ Miami cuenta con varios negocios que ofrecen alternativas vegetarianas, sin emba
 
 Analizando los tres restaurantes que pertenecen al conglomerado de nuestro cliente, envegan es el restaurante del conglomerado que mejor puede competir, ya que su menú es el más completo ofrece:
 
-FastFood con una gran variedad de entradas.
+FastFood con una gran variedad de entradas
+
 Ensaladas
+
 Wraps
+
 Bowls de comida asiática
+
 Sandwiches
+
 Jugos y bebidas naturales
+
 Postres
+
 En base a todo lo anteriormente dicho, hay dos recomendaciones clave que nos gustaría hacer.
 
 Para expandir su mercado puede considerar incluir Pizzas vegetarianas, esto no lo ofrece ninguno de los competidores investigados y pertenece al top de categorías.
