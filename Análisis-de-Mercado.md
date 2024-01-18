@@ -39,10 +39,15 @@ Miami cuenta con varios negocios que ofrecen alternativas vegetarianas, sin emba
 # Análisis de competencia.
 
 1.- Prana:Es una cafetería cuya especialidad son los Bowls vegetarianos, además ofrece clases de Yoga y de cocina saludable.
+
 2.- MintyZ: Es un restaurante que funciona con un sistema de reservas, con caterings de comida asiática y platos bastante elaborados.
+
 3.- Sweetgreen: Es una cadena de restaurantes de comida rápida vegetariana, vende: Bowls, ensaladas, platos de gastronomía asiática y judía.
+
 4.- The cocinita: Es un restaurante que ofrece la comida latina adaptada a una dieta vegetariana: Hamburguesas, arepas, tacos, choripanes y sopas. Su mayor fortaleza es la publicidad por medio de redes sociales.
+
 5.- Plant Food & Wine: Es un restaurante de comida Gourmet en Miami Beach.
+
 
 Analizando los tres restaurantes que pertenecen al conglomerado de nuestro cliente, envegan es el restaurante del conglomerado que mejor puede competir, ya que su menú es el más completo ofrece:
 
@@ -61,20 +66,30 @@ Puede incursionar en la categoría Nightlife, extendiendo su horario de cierre d
 
 Fortalezas.
 
-Un menú que abarca un mayor mercado que sus competidores.
-Se adapta mejor a las categorías más populares del mercado estadounidense.
-Su página web y su información en redes es más clara que la de sus competidores
-Su marca es más fácil de reconocer
-Facilidad para capacitar personal al no requerir de conocimientos especializados
-Los platos se pueden realizar rápidamente
-Sus platos son más económicos
+1.-Un menú que abarca un mayor mercado que sus competidores.
+
+2.-Se adapta mejor a las categorías más populares del mercado estadounidense.
+
+3.-Su página web y su información en redes es más clara que la de sus competidores
+
+4.-Su marca es más fácil de reconocer
+
+5.-Facilidad para capacitar personal al no requerir de conocimientos especializados
+
+6.-Los platos se pueden realizar rápidamente
+
+7.-Sus platos son más económicos
 
 Debilidades.
 
-Los platos no son tan elaborados como los de sus competidores.
-No aprovecha las redes sociales para hacer publicidad, teniendo estas bastante inactividad.
-Los establecimientos que tiene son pequeños.
-Requiere de un mayor equipamiento para elaborar los platos.
+1.-Los platos no son tan elaborados como los de sus competidores.
+
+2.-No aprovecha las redes sociales para hacer publicidad, teniendo estas bastante inactividad.
+
+3.-Los establecimientos que tiene son pequeños.
+
+4.-Requiere de un mayor equipamiento para elaborar los platos.
+
 
 # Análisis de zonas
 
