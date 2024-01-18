@@ -12,16 +12,24 @@ En cuanto a grupos etarios Miami cuenta con una población en su mayoría joven:
 
 ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Reviews_google_veg.png)
 
-https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Reviews_yelp_veg.png
+a) Número de reseñas que recibieron los restaurantes vegetarianos a lo largo de los años en Google
 
-En estos gráficos se observa un incremento en las reseñas que reciben los restaurantes vegetarianos por año en Estados Unidos, lo que indica una participación y una demanda cada vez mayor de este nicho en el mercado. Según nuestra base de datos, solamente el 1,8% de los restaurantes se especializa en comida vegetariana, teniendo en cuenta que el 6% de los Estado-Unidenses se declara abiertamente vegetariano y el 3% vegano, nuestro cliente tiene una gran oportunidad para satisfacer la demanda y hacerlo redituable. 
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Reviews_yelp_veg.png)
+
+b) Número de reseñas que recibieron los restaurantes vegetarianos a lo largo de los años en Yelp
+
+En estos gráficos se observa un incremento en las reseñas que reciben los restaurantes vegetarianos por año en Estados Unidos, lo que indica una participación y una demanda cada vez mayor de este nicho en el mercado salvo por la pandemia. Según nuestra base de datos, solamente el 1,8% de los restaurantes se especializa en comida vegetariana, teniendo en cuenta que el 6% de los Estado-Unidenses se declara abiertamente vegetariano y el 3% vegano, nuestro cliente tiene una gran oportunidad para satisfacer la demanda y hacerlo redituable. 
 
 En base a nuestros análisis detectamos que las cinco categorías más populares dentro del territorio son:
 
 Fast Food
+
 Take Out
+
 Pizza
+
 Nightlife
+
 Sandwich
 
 Esto es muy importante, ya que nos permite realizar sugerencias en base a lo que demanda el mercado, si nuestro cliente se sabe adaptar de una manera adecuada sin duda logrará incrementar sus utilidades.
@@ -70,8 +78,13 @@ Requiere de un mayor equipamiento para elaborar los platos.
 
 # Análisis de zonas
 
-**Mostrar mapas de calor y llegar a conclusiones
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Miami_calor_normal.png)
 
+a) Mapa de calor de la presencia de restaurantes en Miami
+
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Miami_calor_vegetariano.png)
+
+b) Mapa de calor de la presencia de restaurantes vegetarianos en Miami
 
 En la comparativa se puede apreciar como la mayoría de restaurantes con ofertas vegetarianas se ubican en la segunda zona de mayor movimiento, sin embargo cerca del puerto donde está la zona comercial más llamativa no tienen tanta presencia. 
 
