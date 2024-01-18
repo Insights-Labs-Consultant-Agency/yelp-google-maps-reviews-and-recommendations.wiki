@@ -10,7 +10,9 @@ En cuanto a grupos etarios Miami cuenta con una población en su mayoría joven:
 
 # Análisis de Tendencias.
 
-INSERTAR HISTOGRAMAS
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Reviews_google_veg.png)
+
+https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Reviews_yelp_veg.png
 
 En estos gráficos se observa un incremento en las reseñas que reciben los restaurantes vegetarianos por año en Estados Unidos, lo que indica una participación y una demanda cada vez mayor de este nicho en el mercado. Según nuestra base de datos, solamente el 1,8% de los restaurantes se especializa en comida vegetariana, teniendo en cuenta que el 6% de los Estado-Unidenses se declara abiertamente vegetariano y el 3% vegano, nuestro cliente tiene una gran oportunidad para satisfacer la demanda y hacerlo redituable. 
 
