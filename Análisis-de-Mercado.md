@@ -44,12 +44,19 @@ Miami cuenta con varios negocios que ofrecen alternativas vegetarianas, sin emba
 
 2.- MintyZ: Es un restaurante que funciona con un sistema de reservas, con caterings de comida asiática y platos bastante elaborados.
 
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/minty1.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/minty2.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/minty3.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/minty4.jpg)
+
 3.- Sweetgreen: Es una cadena de restaurantes de comida rápida vegetariana, vende: Bowls, ensaladas, platos de gastronomía asiática y judía.
+
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/swet1.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/swet2.png) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/swet3.png) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/swet4.png)
 
 4.- The cocinita: Es un restaurante que ofrece la comida latina adaptada a una dieta vegetariana: Hamburguesas, arepas, tacos, choripanes y sopas. Su mayor fortaleza es la publicidad por medio de redes sociales.
 
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/cocinita1.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/cocinita2.png) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/cocinita3.png) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/cocinita4.png)
+
 5.- Plant Food & Wine: Es un restaurante de comida Gourmet en Miami Beach.
 
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/plant1.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/plant2.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/plant3.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/plant4.jpg)
 
 Analizando los tres restaurantes que pertenecen al conglomerado de nuestro cliente, envegan es el restaurante del conglomerado que mejor puede competir, ya que su menú es el más completo ofrece:
 
