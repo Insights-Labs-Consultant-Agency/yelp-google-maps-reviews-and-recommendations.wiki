@@ -39,6 +39,8 @@ Miami cuenta con varios negocios que ofrecen alternativas vegetarianas, sin emba
 # Análisis de competencia.
 
 1.- Prana:Es una cafetería cuya especialidad son los Bowls vegetarianos, además ofrece clases de Yoga y de cocina saludable.
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/prana1.jpg) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/prana2.jpg)
+![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Prana3.png) ![](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/develop/docs/assets/images/Prana4.png)
 
 2.- MintyZ: Es un restaurante que funciona con un sistema de reservas, con caterings de comida asiática y platos bastante elaborados.
 
