@@ -1,5 +1,5 @@
 <!-- TODO: Agregar banner path-->
-![Banner](dasda)
+<!-- ![Banner](src-banner) -->
 
 ## Contenido
 1. <a href="#insights-labs-🚀">Sobre nosotros</a>
