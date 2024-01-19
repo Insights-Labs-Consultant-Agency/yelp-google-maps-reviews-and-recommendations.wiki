@@ -14,7 +14,7 @@ Este proyecto se trata de analizar el mercado estadounidense de comida vegetaria
 
 Nuestro cliente es un conglomerado de empresas de restaurantes de comida vegetariana y afines, que desea expandir su mercado y ofrecer una mejor experiencia a sus clientes. El conglomerado está formado por tres franquicias: envegan, NuVegan Cafe y Veggie Grill.
 
-![Logo de envegan](https://raw.githubusercontent.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/reference-arquitecture/assets/icons/envegan-logo.png)
+![Logo de envegan](https://raw.githubusercontent.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/main/assets/icons/envegan-logo.png)
 
 ### **envegan**: 
 Es una franquicia de restaurantes veganos que se fundó en 2020 en Atlanta, Georgia. 
@@ -31,7 +31,7 @@ Es una franquicia de restaurantes veganos que se fundó en 2020 en Atlanta, Geor
 - Sus **oportunidades** son el crecimiento de la demanda de comida vegana, la conciencia ambiental y el bienestar animal, la innovación tecnológica y la diversificación de productos. 
 - Sus **amenazas** son la competencia de otros restaurantes, la regulación sanitaria y la inestabilidad económica.
 
-![Logo de NuVegan Cafe](https://raw.githubusercontent.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/reference-arquitecture/assets/icons/nuvegan-logo.png)
+![Logo de NuVegan Cafe](https://raw.githubusercontent.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/main/assets/icons/nuvegan-logo.png)
 
 ### **NuVegan Cafe**: 
 Es una franquicia de restaurantes veganos que se fundó en 2015 en Washington, D.C. 
@@ -48,7 +48,7 @@ Es una franquicia de restaurantes veganos que se fundó en 2015 en Washington, D
 - Sus **oportunidades** son el aumento de la conciencia sobre los beneficios de la comida vegana, la expansión a nuevos mercados y la alianza con otros actores sociales. 
 - Sus **amenazas** son la saturación del mercado, la presión de los precios y la adaptación a las nuevas tendencias.
 
-![Logo de NuVegan Cafe](https://raw.githubusercontent.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/reference-arquitecture/assets/icons/veggiegrill-logo.png)
+![Logo de NuVegan Cafe](https://raw.githubusercontent.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/main/assets/icons/veggiegrill-logo.png)
 
 ### **Veggie Grill**: 
 Es una franquicia de restaurantes veganos que se fundó en 2006 en Irvine, California.    
