@@ -35,7 +35,7 @@ El stack tecnológico elegido se compone de los siguientes servicios:
 
 El flujo de trabajo del proyecto se basa en la arquitectura lógica de las plataformas de análisis de datos modernas, donde cada capa está compuesta por varios componentes que promueven la separación de preocupaciones, el desacoplamiento de tareas y la flexibilidad. Las capas son: capa de ingesta, capa de almacenamiento, capa de catalogación y búsqueda, capa de procesamiento, capa de consumo y capa de seguridad y gobernabilidad. En el diagrama siguiente se muestra esta arquitectura.
 
-![Diagrama de Arquitectura](https://raw.githubusercontent.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/reference-arquitecture/assets/images/reference-architecture.png)
+![Diagrama de Arquitectura](https://github.com/Insights-Labs-Consultant-Agency/yelp-google-maps-reviews-and-recommendations/blob/b937c39fd4be696b2ae2e7b2842771a84746800a/assets/images/reference-architecture.png)
 
 El flujo de trabajo empleado se puede describir de la siguiente manera:
 
