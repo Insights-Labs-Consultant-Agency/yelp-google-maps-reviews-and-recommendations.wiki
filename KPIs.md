@@ -11,7 +11,7 @@
 Mide el grado de satisfacción de los clientes con los restaurantes de comida saludable y afines, utilizando la cantidad de reseñas positivas como indicador. Este KPI es importante porque refleja la calidad del servicio y la fidelización de los clientes, y puede influir en la reputación y la rentabilidad de los negocios.
 
 * **Métrica**: Cantidad de reseñas positivas
-* **Objetivo**: Aumentar 10% las reseñas positivas trismetralmente.
+* **Objetivo**: Aumentar 10% las reseñas positivas mensualmente.
 
 $$
 \mathrm{KPI}=\dfrac{R_{positivos}}{R_{total}}\cdot100
